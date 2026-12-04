@@ -1,0 +1,188 @@
+{
+  "dataset": "UCI Machine Learning Repository (Dataset 350: Default of Credit Card Clients)",
+  "total_records": 30000,
+  "train_records": 24000,
+  "holdout_records": 6000,
+  "holdout_observed_defaults": 1327,
+  "holdout_non_defaults": 4673,
+  "holdout_base_default_rate": 0.2212,
+  "excluded_columns": [
+    "ID",
+    "default.payment.next.month"
+  ],
+  "input_features": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "model_type": "StandardScaler + LogisticRegression (L2 regularized)",
+  "holdout_discrimination": {
+    "roc_auc": 0.7076,
+    "brier_score": 0.1467,
+    "log_loss": 0.4711
+  },
+  "stated_review_capacity": 600,
+  "baseline_comparison": {
+    "standard_0_50": {
+      "threshold": 0.5,
+      "review_volume": 463,
+      "correct_flags": 318,
+      "false_flags": 145,
+      "missed_defaults": 1009,
+      "true_negatives": 4528,
+      "precision": 0.6868,
+      "recall": 0.2396,
+      "false_flag_rate": 0.031,
+      "review_share_pct": 7.72
+    },
+    "capacity_optimal": {
+      "threshold": 0.46,
+      "review_volume": 584,
+      "correct_flags": 391,
+      "false_flags": 193,
+      "missed_defaults": 936,
+      "true_negatives": 4480,
+      "precision": 0.6695,
+      "recall": 0.2946,
+      "false_flag_rate": 0.0413,
+      "review_share_pct": 9.73
+    }
+  },
+  "feature_coefficients": [
+    {
+      "feature": "PAY_0",
+      "coefficient": 0.661,
+      "odds_ratio": 1.9367
+    },
+    {
+      "feature": "BILL_AMT1",
+      "coefficient": -0.3162,
+      "odds_ratio": 0.7289
+    },
+    {
+      "feature": "PAY_AMT1",
+      "coefficient": -0.2022,
+      "odds_ratio": 0.817
+    },
+    {
+      "feature": "PAY_AMT2",
+      "coefficient": -0.1796,
+      "odds_ratio": 0.8356
+    },
+    {
+      "feature": "LIMIT_BAL",
+      "coefficient": -0.1332,
+      "odds_ratio": 0.8753
+    },
+    {
+      "feature": "EDUCATION",
+      "coefficient": -0.0973,
+      "odds_ratio": 0.9073
+    },
+    {
+      "feature": "PAY_3",
+      "coefficient": 0.0972,
+      "odds_ratio": 1.1021
+    },
+    {
+      "feature": "PAY_2",
+      "coefficient": 0.0931,
+      "odds_ratio": 1.0976
+    },
+    {
+      "feature": "BILL_AMT2",
+      "coefficient": 0.0929,
+      "odds_ratio": 1.0974
+    },
+    {
+      "feature": "AGE",
+      "coefficient": 0.0738,
+      "odds_ratio": 1.0766
+    },
+    {
+      "feature": "MARRIAGE",
+      "coefficient": -0.0725,
+      "odds_ratio": 0.9301
+    },
+    {
+      "feature": "PAY_4",
+      "coefficient": 0.0604,
+      "odds_ratio": 1.0623
+    },
+    {
+      "feature": "SEX",
+      "coefficient": -0.056,
+      "odds_ratio": 0.9456
+    },
+    {
+      "feature": "BILL_AMT3",
+      "coefficient": 0.0483,
+      "odds_ratio": 1.0494
+    },
+    {
+      "feature": "BILL_AMT4",
+      "coefficient": 0.0388,
+      "odds_ratio": 1.0396
+    },
+    {
+      "feature": "PAY_AMT4",
+      "coefficient": -0.038,
+      "odds_ratio": 0.9627
+    },
+    {
+      "feature": "PAY_AMT3",
+      "coefficient": -0.0317,
+      "odds_ratio": 0.9688
+    },
+    {
+      "feature": "PAY_AMT6",
+      "coefficient": -0.0289,
+      "odds_ratio": 0.9715
+    },
+    {
+      "feature": "BILL_AMT5",
+      "coefficient": 0.0272,
+      "odds_ratio": 1.0276
+    },
+    {
+      "feature": "PAY_AMT5",
+      "coefficient": -0.0225,
+      "odds_ratio": 0.9778
+    },
+    {
+      "feature": "PAY_6",
+      "coefficient": 0.018,
+      "odds_ratio": 1.0181
+    },
+    {
+      "feature": "BILL_AMT6",
+      "coefficient": -0.0024,
+      "odds_ratio": 0.9976
+    },
+    {
+      "feature": "PAY_5",
+      "coefficient": -0.0007,
+      "odds_ratio": 0.9993
+    }
+  ]
+}
