@@ -215,7 +215,7 @@ export default function App() {
       <header className="topbar">
         <div className="topbar-inner">
           <div className="brand-group">
-            <span className="brand-mark">CREDIT_RISK_OS</span>
+            <span className="brand-mark">THRESHOLD ENGINE</span>
             <span className="brand-title">Credit Risk Threshold Lab</span>
           </div>
 
