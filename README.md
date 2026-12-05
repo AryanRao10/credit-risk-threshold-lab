@@ -12,12 +12,13 @@ Standard binary classifiers default to a fixed `0.50` probability cutoff without
 
 ```mermaid
 flowchart LR
-    A[UCI Credit Default Dataset<br/>30,000 Records] --> B[Stratified Train / Holdout Split<br/>N = 6,000 Holdout]
-    B --> C[Logistic Regression Pipeline<br/>backend/artifacts/]
-    C --> D[FastAPI Evaluation Engine<br/>backend/app/metrics.py & main.py]
-    D --> E[React + Vite Workbench<br/>4 Interactive Views]
-    D --> F[Automated pytest Suite<br/>tests/test_metrics.py
+    A["UCI Credit Default Dataset - 30,000 Records"] --> B["Stratified Train and Holdout Split - N = 6,000 Holdout"]
+    B --> C["Logistic Regression Pipeline - backend/artifacts/"]
+    C --> D["FastAPI Evaluation Engine - backend/app/metrics.py and main.py"]
+    D --> E["React and Vite Workbench - 4 Interactive Views"]
+    D --> F["Automated pytest Suite - tests/test_metrics.py"]
 ```
+
 ## Holdout Validation Summary ($N = 6,000$ Stratified Accounts)
 
 | Configuration | Flagged Reviews ($TP + FP$) | Caught Defaults ($TP$) | False Flags ($FP$) | Missed Defaults ($FN$) | Recall | Precision |
